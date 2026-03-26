@@ -1,0 +1,102 @@
+body{
+    direction: rtl;
+    margin: 0;
+    padding: 0;
+    font-family:Verdana, Geneva, Tahoma, sans-serif.;
+
+}
+header h1{
+    color:black;
+}
+.btn1{
+background-color: crimson;
+
+}
+.btn2{
+    background-color: white;
+
+}
+.button{
+    border-radius: 5px;
+    border: crimson;
+    border: 1px;
+    width: 150px;
+    height: 50px;
+    font-weight: 500;
+    font-size: large;
+margin: 20px;
+
+}
+nav ul{
+    display: flex;
+    list-style-type: none;
+    justify-content: space-evenly;
+}
+nav ul li {
+    background-color:rgb(red, green, blue);
+    padding: 10px;
+    border-radius: 5px;
+}
+nav ul li a {
+    text-decoration: none;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: large;
+
+}
+main{
+    text-align: center;
+}
+.hero h2 {
+    background-color: plum;
+    color: black;
+    display: block;
+    padding: 10px;
+    width: 100%;
+}
+/* Form Container */
+form {
+    max-width: 450px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* Cards & Groups Styling */
+.card, .csrd, .form-group {
+    background-color: white;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Inputs & Select Elements */
+input, select {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 1rem;
+    outline: none;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Submit Button */
+button[type="submit"] {
+    background-color: crimson;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    width: 100%;
+    transition: 0.3s;
+}
+
+button[type="submit"]:hover {
+    background-color: darkred;
+    transform: translateY(-2px);
+}
